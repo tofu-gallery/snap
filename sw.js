@@ -7,7 +7,7 @@ if (self.location.hostname === 'localhost' ||
     // Prevent caching during development
     cacheBuster = Date.now();
 }
-var snapVersion = '12.4.5',
+var snapVersion = '12.4.6',
     cacheName = `snap-pwa-${snapVersion}`,
     filesToCache = [
         'snap.html',
@@ -131,13 +131,11 @@ var snapVersion = '12.4.5',
         'libraries/ble/init.js',
 
         'libraries/code2blocks_module.xml',
-        'libraries/colors.xml',
         'libraries/colors_module.xml',
         'libraries/continuations_module.xml',
         'libraries/costume_composition_module.xml',
         'libraries/crayons.xml',
         'libraries/drawPath_module.xml',
-        'libraries/Eisenbergification.xml',
 
         // Edge
         'libraries/edge AI.xml',
@@ -145,6 +143,7 @@ var snapVersion = '12.4.5',
         'libraries/edge/edge.js',
 
         'libraries/embroidery_module.xml',
+        'libraries/gridgames-module.xml',
         'libraries/events_module.xml',
         'libraries/frequency_distribution_module.xml',
         'libraries/halo_module.xml',
@@ -152,7 +151,6 @@ var snapVersion = '12.4.5',
         'libraries/HummingbirdBlocks.xml',
         'libraries/iteration-composition.xml',
         'libraries/list_comprehension_module.xml',
-        'libraries/list-utilities.xml',
         'libraries/lists_module.xml',
         'libraries/localstorage_module.xml',
         'libraries/tiles_module.xml',
